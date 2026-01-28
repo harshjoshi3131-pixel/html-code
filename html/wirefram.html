@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio Wireframe</title>
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#fafafa;
+    }
+
+    .container{
+      width:90%;
+      margin:auto;
+    }
+
+    .section{
+      border:1px solid #999;
+      margin:30px 0;
+      padding:20px;
+    }
+
+    .section h2{
+      text-align:center;
+      margin-bottom:20px;
+      font-size:18px;
+      letter-spacing:1px;
+    }
+
+    .row{
+      display:flex;
+      gap:20px;
+    }
+
+    .col{
+      flex:1;
+      border:1px solid #aaa;
+      padding:20px;
+      text-align:center;
+    }
+
+    .box{
+      height:100px;
+      background:#ddd;
+      margin-bottom:10px;
+    }
+
+    /* Projects Grid */
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(3,1fr);
+      gap:20px;
+    }
+
+    /* Footer */
+    .footer{
+      display:flex;
+      justify-content:space-between;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- SKILLS SECTION -->
+  <div class="section">
+    <h2>SKILLS</h2>
+    <div class="row">
+      <div class="col">
+        <div class="box"></div>
+        C Language
+      </div>
+      <div class="col">
+        <div class="box"></div>
+        HTML
+      </div>
+      <div class="col">
+        <div class="box"></div>
+        CSS
+      </div>
+      <div class="col">
+        <div class="box"></div>
+        Bootstrap
+      </div>
+    </div>
+  </div>
+
+  <!-- PROJECTS SECTION -->
+  <div class="section">
+    <h2>PROJECTS</h2>
+    <div class="grid">
+      <div class="col"><div class="box"></div>Project 1</div>
+      <div class="col"><div class="box"></div>Project 2</div>
+      <div class="col"><div class="box"></div>Project 3</div>
+      <div class="col"><div class="box"></div>Project 4</div>
+      <div class="col"><div class="box"></div>Project 5</div>
+      <div class="col"><div class="box"></div>Project 6</div>
+    </div>
+  </div>
+
+  <!-- SERVICES / INFORMATION -->
+  <div class="section">
+    <h2>SERVICES</h2>
+    <div class="row">
+      <div class="col">Web Design</div>
+      <div class="col">Frontend Development</div>
+      <div class="col">Responsive Layout</div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="section">
+    <h2>CONTACT</h2>
+    <div class="footer">
+      <div class="col">Email<br>yourmail@email.com</div>
+      <div class="col">Phone<br>+91 XXXXXXXX</div>
+      <div class="col">Location<br>India</div>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,42 @@
+.heding1{
+    font-size: large;
+    font-family:'Times New Roman', Times, serif;
+}
+
+.start{
+    text-align: start;
+}
+
+.center{
+    text-align: center;
+}
+
+.end{
+    text-align: end;
+}
+
+.list{
+    text-decoration: none;
+}
+
+.para{
+    word-spacing: 10px;
+    text-align: justify;
+    line-height: 40px;
+    font-family: "Dancing Script", cursive;
+    color: brown;
+}
+
+.hi{
+    text-transform: capitalize;
+}
+
+.ho{
+    text-transform: uppercase;
+}
+.he{
+    text-transform: lowercase;
+}
+.fa-solid fa-face-smile{
+    text-align: center;
+}

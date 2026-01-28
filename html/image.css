@@ -1,0 +1,23 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#home {
+  height: 800px;
+  border: 2px solid black;
+}
+
+.image {
+  background: url("https://images.pexels.com/photos/712867/pexels-photo-712867.jpeg");
+  height: 1000px;
+  width: 2000px;
+  background-attachment: fixed;
+  background-size:cover;
+}
+
+#footer {
+  height: 800px;
+  border: 2px solid black;
+}

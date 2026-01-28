@@ -1,0 +1,67 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  height: 500vh;
+}
+
+.container {
+  height: 800px;
+  width: 800px;
+  border: 2px solid black;
+  margin: auto;
+  margin-top: 100px;
+}
+ 
+
+.box {
+  height: 100px;
+  width: 100px;
+  border: 1px solid black;
+  color: white;
+}
+
+
+
+.blue {
+  background-color: rgb(62, 62, 255);
+  position: static;
+  top: 500px;
+  bottom: 20px;
+  left: 320px;
+  right: 100px;
+}
+
+
+
+.green {
+  background-color: rgb(35, 187, 35);
+  position: relative;
+  top: 50px;
+  right: 100px;
+  z-index: 1;
+}
+
+
+.red {
+  background-color: red;
+  position: absolute;
+  left: 500px;
+  z-index: 2;
+}
+
+
+
+.purple {
+  background-color: purple;
+  position: fixed;
+  bottom: 200px;
+}
+
+.pink {
+  background-color: pink;
+  position: sticky;
+  top: 200px;
+  z-index: 3;
+}
